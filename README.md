@@ -1,7 +1,7 @@
 # BeerAdvocate_Big_Data
 ## 🍺 The Beer project  🍺   
 -----
-Graph databases are a natural way of navigating distinct types of data. For this first project we will be taking a graph database to analyse beer and breweries!   
+Graph databases are a natural way of navigating distinct types of data. We will be taking a graph database to analyse beer and breweries!   
 ----
 For reference the dataset used for this project has been extracted from [kaggle](https://www.kaggle.com/ehallmar/beers-breweries-and-beer-reviews), released by Evan Hallmark. Even though the author does not present metadata on the origin of the data it is probably a collection of open data from places like [beeradvocate](https://www.beeradvocate.com/)_.
 
